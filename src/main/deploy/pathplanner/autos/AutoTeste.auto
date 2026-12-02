@@ -1,0 +1,61 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "pegarPeca"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irProximoSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "pegarPeca"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irTerceiroSkystone"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "pegarPeca"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "irArranhaCeu"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "largarPeca"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
